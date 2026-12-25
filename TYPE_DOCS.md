@@ -1,6 +1,6 @@
 # Formatting logic
 
-This plugin makes two passes when formatting a HubL document. The first pass utilizes Prettier's built in HTML formatter which has it's own specific formatting rules. Two notables rules are:
+This plugin makes two passes when formatting a HubL document. The first pass utilizes Prettier's built in HTML formatter which has its own specific formatting rules. Two notable rules are:
 
 - Self closing tags will contain a `/`: `<img src="" />`
 - HTML tags may be broken up in order to preserve whitespace:
@@ -13,7 +13,7 @@ This plugin makes two passes when formatting a HubL document. The first pass uti
 
 ## HubL formatting rules
 
-- The `body` or children of a block tag will be generally be indented one level deeper
+- The `body` or children of a block tag will generally be indented one level deeper
 - No specific quote type is enforced. However, quotes inside of quotes will be adjusted or escaped as needed
 
 ## Tags
@@ -139,7 +139,7 @@ Note: `&&` is converted to `and`
 ### Or
 
 ```
-foor or bar
+foo or bar
 ```
 
 Note: `||` is converted to `or`
